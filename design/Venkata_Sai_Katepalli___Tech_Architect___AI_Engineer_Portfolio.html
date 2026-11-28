@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Venkata Sai Katepalli — Lead Software Engineer &amp; AI Architect</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            obsidian: "#080e1d",
+            navy: "#0d1322",
+            "navy-light": "#151b2b",
+            "navy-card": "#0F172A",
+            indigo: {
+              electric: "#6366f1",
+              soft: "#818cf8",
+            },
+            cyan: {
+              electric: "#06b6d4",
+              bright: "#22d3ee",
+            },
+            slate: {
+              crisp: "#f8fafc",
+              muted: "#94a3b8",
+              border: "#1E293B",
+            },
+          },
+          fontFamily: {
+            display: ["Space Grotesk", "sans-serif"],
+            sans: ["Inter", "sans-serif"],
+            mono: ["JetBrains Mono", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #080e1d;
+        color: #f8fafc;
+        overscroll-behavior: none;
+      }
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080e1d;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E293B;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #6366f1;
+    }
+  </style>
+</head>
+<body class="bg-[#080e1d] font-sans text-[#f8fafc] antialiased selection:bg-[#06b6d4]/30 selection:text-[#f8fafc]">
+<!-- 1. STICKY MINIMAL TOP NAVIGATION -->
+<header class="fixed top-0 left-0 right-0 z-50 border-b border-[#1E293B]/80 bg-[#080e1d]/80 backdrop-blur-xl">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between gap-6">
+<a class="flex items-center gap-3 group focus:outline-none" href="#">
+<img alt="VK Tech &amp; AI Monogram" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDmSapjkBmqSiN0050BmjJynCiv67LTxG8bkNrhgufS0RchDQhq2I9CtZ05Ln8tBuwBYVGiAU1WjArscFm-Y5jmtWePFjLFj0SjY77gc-ibhKVO98LfHBRJBrQLKrgWWcHIIH3IF1lS1u6r82OKGtyHDMzIGWpyyhvG3bhhs3M3ujZOI7MEmNlNGl77P8WYbnHiBVSQ6FnQQ18ScogSgEuTRUXW5ncZ9h0t169booL3"/>
+<div class="flex flex-col">
+<span class="font-display font-semibold text-base sm:text-lg tracking-tight text-[#f8fafc] group-hover:text-[#06b6d4] transition-colors">
+            Venkata Sai Katepalli
+          </span>
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-[#06b6d4] animate-pulse"></span>
+<span class="font-mono text-[10px] tracking-[0.14em] uppercase text-[#06b6d4]">
+              Architect &amp; AI Engineer
+            </span>
+</div>
+</div>
+</a>
+<nav class="hidden xl:flex items-center gap-7">
+<a class="text-sm text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#about">About</a>
+<a class="text-sm text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#ai-agents">AI &amp; Agents</a>
+<a class="text-sm text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#ventures">Ventures</a>
+<a class="text-sm text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#experience">Experience</a>
+<a class="text-sm text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#tech-stack">Tech Stack</a>
+<a class="text-sm text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#open-source">Open Source</a>
+<a class="text-sm text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center justify-center px-5 py-2 rounded-full bg-[#6366f1] hover:bg-[#4f46e5] text-[#f8fafc] font-display font-medium text-sm transition-all shadow-[0_0_24px_-4px_rgba(99,102,241,0.6)] hover:shadow-[0_0_30px_-2px_rgba(99,102,241,0.8)]" href="#contact">
+          Hire me
+        </a>
+<img alt="Venkata Sai Katepalli" class="w-9 h-9 rounded-full object-cover border border-[#1E293B]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAoSMzYrhKeO3bGnrgzBALakSCl6J5EJnQrK0jjUZgvy-3zaEwwa-PwB2CBzhTQFvqxqSFid_gZeMJgFTDnqS8aNhL0J8DCkDA8NNNtCJAOVYfFGBiMXE6maBxHAThqTtMKQjh-T5eDjOxZxe5-OnXzw9GzFaSDbFWRUF__Kdp7yvTTrwSpRzrP9VAYzxNbNuYA4sZlUjRwIHr1n1q6OfRePnFtRM4ZcrL2qyXnYhS"/>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- 2. HERO SECTION -->
+<section class="relative min-h-[calc(100vh-5rem)] flex items-center py-20 lg:py-28 overflow-hidden border-b border-[#1E293B]/60">
+<!-- WebGL Shader Background -->
+
+<!-- Dark Radial Vignette & Ambient Glows -->
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(8,14,29,0.45)_0%,rgba(8,14,29,0.92)_75%,#080e1d_100%)] pointer-events-none"></div>
+<div class="absolute -top-32 -left-32 w-[32rem] h-[32rem] rounded-full bg-[#6366f1]/15 blur-[130px] pointer-events-none"></div>
+<div class="absolute top-1/3 -right-24 w-[28rem] h-[28rem] rounded-full bg-[#06b6d4]/15 blur-[130px] pointer-events-none"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 w-full flex flex-col gap-12">
+<!-- Live Availability Pill -->
+<div class="inline-flex items-center gap-2.5 self-start px-4 py-2 rounded-full bg-[#151b2b]/80 border border-[#1E293B] backdrop-blur-md">
+<span class="w-2 h-2 rounded-full bg-[#06b6d4] animate-pulse"></span>
+<span class="font-mono text-[11px] tracking-[0.12em] uppercase text-[#06b6d4]">
+            Available for Principal Architect &amp; Fractional AI Engineering Roles
+          </span>
+</div>
+<!-- Headline & Subtext -->
+<div class="flex flex-col gap-6 max-w-4xl">
+<h1 class="font-display font-bold text-4xl sm:text-6xl lg:text-[64px] leading-[1.06] tracking-[-0.03em] text-[#f8fafc]">
+            Building products. <br class="hidden sm:inline"/>
+            Architecting systems. <br/>
+<span class="bg-gradient-to-r from-[#818cf8] via-[#06b6d4] to-[#6366f1] bg-clip-text text-transparent">
+              Now engineering AI.
+            </span>
+</h1>
+<p class="text-lg sm:text-xl text-[#94a3b8] max-w-2xl leading-relaxed">
+            11+ years shipping web products at scale, leading high-velocity engineering squads, and orchestrating resilient, context-aware agentic AI systems for global enterprises.
+          </p>
+</div>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-4">
+<a class="group inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-gradient-to-r from-[#6366f1] to-[#06b6d4] text-[#f8fafc] font-display font-semibold text-base shadow-[0_0_28px_-4px_rgba(99,102,241,0.5)] hover:opacity-95 transition-all" href="#ventures">
+<span>View my work</span>
+<svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</a>
+<a class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-[#151b2b]/80 border border-[#1E293B] hover:border-[#6366f1]/60 text-[#f8fafc] font-display font-semibold text-base backdrop-blur-md transition-all" href="#contact">
+<svg class="w-4 h-4 text-[#06b6d4]" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Let's talk</span>
+</a>
+<a class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-[#0d1322]/90 border border-[#1E293B] font-mono text-sm text-[#94a3b8] hover:text-[#06b6d4] transition-colors" href="mailto:venkatasaisoft@gmail.com">
+<span class="text-[#06b6d4]">&gt;_</span>
+<span>venkatasaisoft@gmail.com</span>
+</a>
+</div>
+<!-- 4-Column Glassmorphic Stat Strip -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 pt-4">
+<div class="p-6 rounded-2xl bg-[#0d1322]/75 border border-[#1E293B] backdrop-blur-xl relative overflow-hidden group hover:border-[#06b6d4]/50 transition-colors">
+<div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#06b6d4] to-transparent"></div>
+<div class="font-display font-bold text-3xl sm:text-4xl text-[#06b6d4]">11+</div>
+<div class="font-display font-semibold text-base text-[#f8fafc] mt-1">Years</div>
+<div class="text-xs sm:text-sm text-[#94a3b8] mt-1">Engineering &amp; Architecture Experience</div>
+</div>
+<div class="p-6 rounded-2xl bg-[#0d1322]/75 border border-[#1E293B] backdrop-blur-xl relative overflow-hidden group hover:border-[#6366f1]/50 transition-colors">
+<div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#6366f1] to-transparent"></div>
+<div class="font-display font-bold text-3xl sm:text-4xl text-[#818cf8]">20+</div>
+<div class="font-display font-semibold text-base text-[#f8fafc] mt-1">Web Apps</div>
+<div class="text-xs sm:text-sm text-[#94a3b8] mt-1">Shipped to Production at Enterprise Scale</div>
+</div>
+<div class="p-6 rounded-2xl bg-[#0d1322]/75 border border-[#1E293B] backdrop-blur-xl relative overflow-hidden group hover:border-[#06b6d4]/50 transition-colors">
+<div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#06b6d4] via-[#6366f1] to-transparent"></div>
+<div class="font-display font-bold text-3xl sm:text-4xl text-[#22d3ee]">4</div>
+<div class="font-display font-semibold text-base text-[#f8fafc] mt-1">Products Founded</div>
+<div class="text-xs sm:text-sm text-[#94a3b8] mt-1">Bootstrapped Ventures across India &amp; Global</div>
+</div>
+<div class="p-6 rounded-2xl bg-[#0d1322]/75 border border-[#1E293B] backdrop-blur-xl relative overflow-hidden group hover:border-[#6366f1]/50 transition-colors">
+<div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#6366f1] to-transparent"></div>
+<div class="font-display font-bold text-3xl sm:text-4xl text-[#6366f1]">10+</div>
+<div class="font-display font-semibold text-base text-[#f8fafc] mt-1">Packages</div>
+<div class="text-xs sm:text-sm text-[#94a3b8] mt-1">Open Source Tooling &amp; NPM Libraries</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. ABOUT / ARCHITECTURAL PROFILE -->
+<section class="py-24 lg:py-32 bg-[#0d1322]/60 border-b border-[#1E293B]/60" id="about">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Portrait + Metadata -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<div class="relative group rounded-2xl p-2 bg-[#151b2b] border border-[#1E293B] shadow-2xl">
+<div class="absolute -inset-0.5 rounded-2xl bg-gradient-to-tr from-[#6366f1]/40 via-[#06b6d4]/30 to-[#6366f1]/40 blur-md opacity-50 group-hover:opacity-80 transition duration-500 -z-10"></div>
+<div class="relative rounded-xl overflow-hidden aspect-square bg-[#080e1d]">
+<img alt="Venkata Sai Katepalli — Lead Software Engineer and AI Architect" class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAoSMzYrhKeO3bGnrgzBALakSCl6J5EJnQrK0jjUZgvy-3zaEwwa-PwB2CBzhTQFvqxqSFid_gZeMJgFTDnqS8aNhL0J8DCkDA8NNNtCJAOVYfFGBiMXE6maBxHAThqTtMKQjh-T5eDjOxZxe5-OnXzw9GzFaSDbFWRUF__Kdp7yvTTrwSpRzrP9VAYzxNbNuYA4sZlUjRwIHr1n1q6OfRePnFtRM4ZcrL2qyXnYhS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#080e1d] via-[#080e1d]/20 to-transparent opacity-90"></div>
+<div class="absolute bottom-5 left-5 right-5 flex flex-col gap-1">
+<span class="font-mono text-[10px] tracking-[0.14em] uppercase text-[#06b6d4]">Current Designation</span>
+<span class="font-display font-semibold text-lg text-[#f8fafc]">Tech Architect @ Lloyds Technology Center</span>
+<span class="text-xs text-[#94a3b8]">Scottish Widows Wealth &amp; Insurance Platform</span>
+</div>
+</div>
+</div>
+<!-- Metadata Table -->
+<div class="rounded-2xl bg-[#151b2b] border border-[#1E293B] p-6 flex flex-col gap-3.5">
+<div class="flex items-center justify-between border-b border-[#1E293B] pb-2.5">
+<span class="font-mono text-[11px] tracking-wider uppercase text-[#94a3b8]">Coordinates</span>
+<span class="font-mono text-sm text-[#06b6d4]">Serilingampally, Hyderabad</span>
+</div>
+<div class="flex items-center justify-between border-b border-[#1E293B] pb-2.5">
+<span class="font-mono text-[11px] tracking-wider uppercase text-[#94a3b8]">Direct Wire</span>
+<a class="font-mono text-sm text-[#f8fafc] hover:text-[#06b6d4] transition-colors" href="tel:+918142241415">+91 8142241415</a>
+</div>
+<div class="flex items-center justify-between border-b border-[#1E293B] pb-2.5">
+<span class="font-mono text-[11px] tracking-wider uppercase text-[#94a3b8]">Academic Pedigree</span>
+<span class="font-mono text-sm text-[#818cf8]">M.Tech (BITS Pilani)</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-mono text-[11px] tracking-wider uppercase text-[#94a3b8]">Specialization</span>
+<span class="text-sm text-[#f8fafc]">Software Engineering</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Narrative + 3 Capability Cards -->
+<div class="lg:col-span-7 flex flex-col gap-8">
+<div class="flex flex-col gap-2">
+<span class="font-mono text-xs tracking-[0.14em] uppercase text-[#06b6d4]">// 01. ARCHITECTURAL PROFILE</span>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-[#f8fafc] tracking-tight">
+              Architectural Vision &amp; Rigorous Systems Execution
+            </h2>
+</div>
+<div class="flex flex-col gap-4 text-[#94a3b8] text-base leading-relaxed">
+<p>
+              Over the course of 11+ years, my trajectory has traversed the full software development lifecycle—commencing with high-precision frontend rendering systems, evolving into distributed cloud microservices, and now pioneering production-grade multi-agent autonomous AI architectures.
+            </p>
+<p>
+              Having commanded technical squads of 10+ engineers across critical financial wealth management at Lloyds Technology Center (Scottish Widows) and enterprise telehealth suites (Careexpand), I specialize in synthesizing business mandates into fault-tolerant, high-throughput technical topologies.
+            </p>
+<p>
+              Beyond enterprise scale, I am a 4x bootstrapped product builder. I construct zero-to-one digital platforms that optimize compute footprints, maximize organic discovery, and leverage frontier AI agents to automate mission-critical knowledge retrieval.
+            </p>
+</div>
+<!-- 3 Capability Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="p-5 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-2.5">
+<svg class="w-6 h-6 text-[#06b6d4]" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<h3 class="font-display font-semibold text-base text-[#f8fafc]">Resilient Cloud</h3>
+<p class="text-xs text-[#94a3b8] leading-relaxed">
+                Decoupled microservices on GCP/AWS with multi-region failover and horizontal auto-scaling.
+              </p>
+</div>
+<div class="p-5 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-2.5">
+<svg class="w-6 h-6 text-[#6366f1]" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<h3 class="font-display font-semibold text-base text-[#f8fafc]">Agentic AI</h3>
+<p class="text-xs text-[#94a3b8] leading-relaxed">
+                Autonomous tool-calling agents, stateful reasoning loops, and deterministic schema outputs.
+              </p>
+</div>
+<div class="p-5 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-2.5">
+<svg class="w-6 h-6 text-[#22d3ee]" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<h3 class="font-display font-semibold text-base text-[#f8fafc]">High Throughput</h3>
+<p class="text-xs text-[#94a3b8] leading-relaxed">
+                Optimized query planning, vector indexing with pgvector/Elastic, and reactive UI pipelines.
+              </p>
+</div>
+</div>
+<!-- BITS Pilani Stamp -->
+<div class="flex items-center gap-4 p-5 rounded-2xl bg-[#151b2b]/80 border border-[#1E293B]">
+<div class="w-11 h-11 rounded-xl bg-[#06b6d4]/10 border border-[#06b6d4]/30 flex items-center justify-center text-[#06b6d4] shrink-0">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<div>
+<div class="font-display font-semibold text-base text-[#f8fafc]">Master of Technology in Software Engineering</div>
+<div class="text-xs sm:text-sm text-[#94a3b8]">Birla Institute of Technology and Science (BITS), Pilani — Work Integrated Learning Programmes</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. FRONTIER INTELLIGENCE (AI & AGENTIC SYSTEMS) -->
+<section class="py-24 lg:py-32 border-b border-[#1E293B]/60" id="ai-agents">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-14">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="font-mono text-xs tracking-[0.14em] uppercase text-[#06b6d4]">// 02. FRONTIER INTELLIGENCE</span>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-[#f8fafc] tracking-tight">
+              Next-Gen Intelligent Systems &amp; Agents
+            </h2>
+<p class="text-[#94a3b8] text-base">
+              Engineering robust agent orchestration pipelines, context-rich retrieval architectures, and deterministic evaluation loops.
+            </p>
+</div>
+<div class="inline-flex items-center gap-2.5 self-start px-4 py-2 rounded-xl bg-[#151b2b] border border-[#1E293B] font-mono text-xs text-[#06b6d4]">
+<span class="w-2 h-2 rounded-full bg-[#06b6d4] animate-ping"></span>
+<span>AUTONOMOUS_AGENTS // ACTIVE</span>
+</div>
+</div>
+<!-- 5 AI Pillars Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- 1 -->
+<div class="p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#6366f1]/50 transition-all flex flex-col gap-4">
+<div class="w-10 h-10 rounded-xl bg-[#6366f1]/15 border border-[#6366f1]/30 flex items-center justify-center text-[#818cf8]">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">Generative AI &amp; Prompt Design</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+              Advanced system prompting, chain-of-thought orchestration, few-shot contextual injection, and rigid Pydantic/JSON schema enforcement via native LLM function calling.
+            </p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Few-Shot</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Structured JSON</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Guardrails</span>
+</div>
+</div>
+<!-- 2 -->
+<div class="p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#06b6d4]/50 transition-all flex flex-col gap-4">
+<div class="w-10 h-10 rounded-xl bg-[#06b6d4]/15 border border-[#06b6d4]/30 flex items-center justify-center text-[#06b6d4]">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">Agentic AI &amp; Multi-Agent Loops</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+              Designing self-correcting task decomposition loops, human-in-the-loop validation barriers, dynamic tool invocation, and state machine graph workflows.
+            </p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">ReAct Loops</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Task Graphs</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Tool Use</span>
+</div>
+</div>
+<!-- 3 -->
+<div class="p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#6366f1]/50 transition-all flex flex-col gap-4">
+<div class="w-10 h-10 rounded-xl bg-[#6366f1]/15 border border-[#6366f1]/30 flex items-center justify-center text-[#818cf8]">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">Hybrid RAG &amp; Vector Search</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+              Dense semantic embeddings combined with sparse BM25 retrieval, cross-encoder reranking, hierarchical chunking strategies, and pgvector/Elastic indexing.
+            </p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Cohere Rerank</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">pgvector</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Elasticsearch</span>
+</div>
+</div>
+<!-- 4 -->
+<div class="p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#06b6d4]/50 transition-all flex flex-col gap-4">
+<div class="w-10 h-10 rounded-xl bg-[#06b6d4]/15 border border-[#06b6d4]/30 flex items-center justify-center text-[#06b6d4]">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">LangChain, LangGraph &amp; LlamaIndex</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+              Production orchestration using LangGraph cyclical graphs, state memory stores, asynchronous token streaming, and automated evaluation frameworks (RAGAS).
+            </p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">LangGraph</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">LlamaIndex</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">RAGAS Eval</span>
+</div>
+</div>
+<!-- 5 (Spans 2 cols on lg) -->
+<div class="p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#6366f1]/50 transition-all flex flex-col gap-4 md:col-span-2 lg:col-span-2">
+<div class="w-10 h-10 rounded-xl bg-[#6366f1]/15 border border-[#6366f1]/30 flex items-center justify-center text-[#818cf8]">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">Google ADK &amp; Multi-Modal Frontier Models</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+              Native integrations with Google AI Studio and Vertex AI pipelines. Harnessing Gemini 1.5 Pro and Flash massive context windows (2M+ tokens) for deep repository comprehension, multi-modal PDF parsing, and low-latency production inference routing.
+            </p>
+<div class="flex flex-wrap gap-2 mt-auto pt-2">
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Gemini 1.5 Pro</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Vertex AI</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">2M Context</span>
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#94a3b8]">Multi-Modal</span>
+</div>
+</div>
+</div>
+<!-- 2 Featured Terminal-Style Case Study Cards -->
+<div class="flex flex-col gap-6 pt-4">
+<span class="font-mono text-xs tracking-[0.14em] uppercase text-[#06b6d4]">// FEATURED AI ARCHITECTURE IMPLEMENTATIONS</span>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- AGENT-01 -->
+<div class="p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] flex flex-col gap-5">
+<div class="flex items-center justify-between gap-2">
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#06b6d4]">SYSTEM SPEC // AGENT-01</span>
+<span class="font-mono text-xs text-[#94a3b8]">TypeScript / Python / Claude 3.5</span>
+</div>
+<h4 class="font-display font-semibold text-xl text-[#f8fafc]">Autonomous Code Refactoring &amp; Security Audit Agent</h4>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Designed a multi-agent workflow that ingests enterprise monolith codebases, parses AST trees, isolates high-cyclomatic complexity modules, and autonomously generates pull requests complete with unit tests and vulnerability mitigation.
+              </p>
+<div class="rounded-xl bg-[#080e1d] border border-[#1E293B] p-4 font-mono text-xs flex flex-col gap-1.5">
+<div class="flex items-center gap-2 pb-2 border-b border-[#1E293B]/80 text-[#94a3b8]">
+<span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+<span class="ml-1 text-[11px]">audit-agent --repo=monolith-core</span>
+</div>
+<p class="text-[#06b6d4]">&gt; AST Analysis complete: 142 functions analyzed</p>
+<p class="text-[#f8fafc]">&gt; Discovered 3 N+1 query bottlenecks in /src/services/billing</p>
+<p class="text-[#818cf8]">&gt; Synthesizing Jest test suites: 100% assertions green</p>
+<p class="text-emerald-400">&gt; PR #1409 generated: +420 / -890 lines optimized</p>
+</div>
+</div>
+<!-- RAG-02 -->
+<div class="p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] flex flex-col gap-5">
+<div class="flex items-center justify-between gap-2">
+<span class="px-2.5 py-1 rounded-md bg-[#151b2b] border border-[#1E293B] font-mono text-[11px] text-[#818cf8]">SYSTEM SPEC // RAG-02</span>
+<span class="font-mono text-xs text-[#94a3b8]">pgvector / Gemini 1.5 / LangGraph</span>
+</div>
+<h4 class="font-display font-semibold text-xl text-[#f8fafc]">Enterprise Context-Aware Financial Knowledge RAG</h4>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Engineered a high-assurance semantic engine querying thousands of pages of UK wealth management mandates and Scottish Widows regulatory clauses. Includes page-level source anchoring, semantic chunk reranking, and zero-hallucination verification.
+              </p>
+<div class="rounded-xl bg-[#080e1d] border border-[#1E293B] p-5 font-mono text-xs flex flex-col gap-3 mt-auto">
+<div class="flex items-center justify-between">
+<span class="text-[#f8fafc]">Mean Query Latency</span>
+<span class="text-[#06b6d4] font-semibold text-sm">280ms</span>
+</div>
+<div class="w-full bg-[#151b2b] h-2 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-[#06b6d4] to-[#6366f1] h-full w-[94%] rounded-full"></div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="text-[#94a3b8]">Citation Accuracy</span>
+<span class="text-[#818cf8] font-semibold text-sm">99.4%</span>
+</div>
+<div class="w-full bg-[#151b2b] h-2 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-[#6366f1] to-[#22d3ee] h-full w-[99.4%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. ENTREPRENEURSHIP & BUILDS (VENTURES) -->
+<section class="py-24 lg:py-32 bg-[#0d1322]/60 border-b border-[#1E293B]/60" id="ventures">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-14">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="font-mono text-xs tracking-[0.14em] uppercase text-[#06b6d4]">// 03. ENTREPRENEURSHIP &amp; BUILDS</span>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-[#f8fafc] tracking-tight">Founder &amp; Product Builder</h2>
+<p class="text-[#94a3b8] text-base">
+            Four digital businesses founded, architected, coded from line zero, and launched into live commercial production.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- EBechana -->
+<div class="rounded-2xl bg-[#151b2b]/80 border border-[#1E293B] hover:border-[#06b6d4]/50 transition-all flex flex-col justify-between overflow-hidden">
+<div class="p-7 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] border border-[#1E293B] font-mono text-[11px] uppercase text-[#06b6d4]">Marketplace Platform</span>
+<a class="inline-flex items-center gap-1 font-mono text-xs text-[#818cf8] hover:text-[#f8fafc] transition-colors" href="https://ebechana.com" rel="noopener noreferrer" target="_blank">
+<span>ebechana.com</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+<h3 class="font-display font-bold text-2xl text-[#f8fafc]">EBechana</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                India's modern classifieds marketplace connecting C2C buyers and sellers. Features instant digital storefront generation, instant photo compression, geolocation indexing, and zero-friction ad distribution.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">React</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Node.js</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">PostgreSQL</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">GCP Cloud Run</span>
+</div>
+</div>
+<div class="px-7 py-4 bg-[#080e1d]/60 border-t border-[#1E293B] flex items-center justify-between">
+<span class="font-mono text-[11px] text-[#94a3b8]">STATUS: LIVE / HIGH SCALE</span>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#6366f1] hover:bg-[#4f46e5] text-[#f8fafc] font-display font-medium text-xs transition-colors" href="https://ebechana.com" rel="noopener noreferrer" target="_blank">
+<span>Visit Platform</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+</div>
+<!-- Aacharya -->
+<div class="rounded-2xl bg-[#151b2b]/80 border border-[#1E293B] hover:border-[#6366f1]/50 transition-all flex flex-col justify-between overflow-hidden">
+<div class="p-7 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] border border-[#1E293B] font-mono text-[11px] uppercase text-[#818cf8]">EdTech &amp; Scheduling</span>
+<a class="inline-flex items-center gap-1 font-mono text-xs text-[#818cf8] hover:text-[#f8fafc] transition-colors" href="https://aacharya.net" rel="noopener noreferrer" target="_blank">
+<span>aacharya.net</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+<h3 class="font-display font-bold text-2xl text-[#f8fafc]">Aacharya</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                India's first verified teacher appointment booking platform. Streamlines 1-on-1 tutoring sessions, automated calendar synchronization, verified credential checks, and direct UPI micro-transactions.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Next.js</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">TypeScript</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Redis</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">AWS Lambda</span>
+</div>
+</div>
+<div class="px-7 py-4 bg-[#080e1d]/60 border-t border-[#1E293B] flex items-center justify-between">
+<span class="font-mono text-[11px] text-[#94a3b8]">STATUS: LIVE / EDTECH</span>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#6366f1] hover:bg-[#4f46e5] text-[#f8fafc] font-display font-medium text-xs transition-colors" href="https://aacharya.net" rel="noopener noreferrer" target="_blank">
+<span>Visit Platform</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+</div>
+<!-- GoTeacherPro -->
+<div class="rounded-2xl bg-[#151b2b]/80 border border-[#1E293B] hover:border-[#6366f1]/50 transition-all flex flex-col justify-between overflow-hidden">
+<div class="p-7 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] border border-[#1E293B] font-mono text-[11px] uppercase text-[#818cf8]">Global SaaS</span>
+<a class="inline-flex items-center gap-1 font-mono text-xs text-[#818cf8] hover:text-[#f8fafc] transition-colors" href="https://goteacherpro.com" rel="noopener noreferrer" target="_blank">
+<span>goteacherpro.com</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+<h3 class="font-display font-bold text-2xl text-[#f8fafc]">GoTeacherPro</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Global marketplace connecting international educators with students worldwide. Incorporates multi-currency Stripe billing, timezone-aware dynamic booking engines, and integrated interactive video rooms.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Vue.js</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">FastAPI</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Stripe Connect</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Docker</span>
+</div>
+</div>
+<div class="px-7 py-4 bg-[#080e1d]/60 border-t border-[#1E293B] flex items-center justify-between">
+<span class="font-mono text-[11px] text-[#94a3b8]">STATUS: LIVE / GLOBAL</span>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#6366f1] hover:bg-[#4f46e5] text-[#f8fafc] font-display font-medium text-xs transition-colors" href="https://goteacherpro.com" rel="noopener noreferrer" target="_blank">
+<span>Visit Platform</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+</div>
+<!-- Kisan365 -->
+<div class="rounded-2xl bg-[#151b2b]/80 border border-[#1E293B] hover:border-[#06b6d4]/50 transition-all flex flex-col justify-between overflow-hidden">
+<div class="p-7 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] border border-[#1E293B] font-mono text-[11px] uppercase text-[#06b6d4]">AgriTech Logistics</span>
+<a class="inline-flex items-center gap-1 font-mono text-xs text-[#818cf8] hover:text-[#f8fafc] transition-colors" href="https://kisan365.com" rel="noopener noreferrer" target="_blank">
+<span>kisan365.com</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+<h3 class="font-display font-bold text-2xl text-[#f8fafc]">Kisan365</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Agri-tech fresh farm produce and vegetable distribution mobile and web application. Architected route-optimization algorithms and inventory forecasting for Hyderabad supply chains.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">React Native</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Node.js</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">MySQL</span>
+<span class="px-2.5 py-1 rounded-md bg-[#080e1d] font-mono text-xs text-[#94a3b8]">AWS SQS</span>
+</div>
+</div>
+<div class="px-7 py-4 bg-[#080e1d]/60 border-t border-[#1E293B] flex items-center justify-between">
+<span class="font-mono text-[11px] text-[#94a3b8]">STATUS: DEPLOYED / HYD SUPPLY</span>
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#6366f1] hover:bg-[#4f46e5] text-[#f8fafc] font-display font-medium text-xs transition-colors" href="https://kisan365.com" rel="noopener noreferrer" target="_blank">
+<span>Visit Platform</span>
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. CHRONOLOGY (EXPERIENCE) -->
+<section class="py-24 lg:py-32 border-b border-[#1E293B]/60" id="experience">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-14">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="font-mono text-xs tracking-[0.14em] uppercase text-[#06b6d4]">// 04. CHRONOLOGY</span>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-[#f8fafc] tracking-tight">11+ Years of Leadership &amp; Delivery</h2>
+<p class="text-[#94a3b8] text-base">
+            From early frontend specialization to leading architectural squads for premier banking, insurance, and healthcare corporations.
+          </p>
+</div>
+<div class="relative flex flex-col gap-8">
+<div class="absolute left-3.5 top-2 bottom-2 w-px bg-[#1E293B]"></div>
+<!-- 1. Lloyds -->
+<div class="relative pl-12">
+<div class="absolute left-2 top-6 w-3.5 h-3.5 rounded-full bg-[#06b6d4] ring-4 ring-[#080e1d] shadow-[0_0_12px_#06b6d4]"></div>
+<div class="p-6 sm:p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] flex flex-col gap-3">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<h3 class="font-display font-semibold text-xl text-[#f8fafc]">LLOYD'S Technology Center</h3>
+<span class="font-mono text-xs text-[#06b6d4]">Oct 2024 — Present</span>
+</div>
+<div class="flex flex-wrap items-center gap-2 text-xs">
+<span class="font-mono uppercase text-[#818cf8]">Lead Software Engineer</span>
+<span class="text-[#94a3b8]">•</span>
+<span class="text-[#94a3b8]">Project: Scottish Widows (UK Insurance &amp; Wealth)</span>
+</div>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Heading a squad of 10 engineers building high-security, compliant wealth advisory and retirement management applications. Designing foundational frontend architecture, micro-frontends, robust GCP serverless routines, and ensuring strict FCA compliance.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">React</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">Node.js</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">TypeScript</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">PostgreSQL</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">GCP</span>
+</div>
+</div>
+</div>
+<!-- 2. TAO Digital -->
+<div class="relative pl-12">
+<div class="absolute left-2 top-6 w-3.5 h-3.5 rounded-full bg-[#6366f1] ring-4 ring-[#080e1d] shadow-[0_0_12px_#6366f1]"></div>
+<div class="p-6 sm:p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] flex flex-col gap-3">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<h3 class="font-display font-semibold text-xl text-[#f8fafc]">TAO DIGITAL INDIA Pvt. Ltd</h3>
+<span class="font-mono text-xs text-[#818cf8]">Dec 2022 — Oct 2024</span>
+</div>
+<div class="flex flex-wrap items-center gap-2 text-xs">
+<span class="font-mono uppercase text-[#06b6d4]">Consultant Team Lead</span>
+<span class="text-[#94a3b8]">•</span>
+<span class="text-[#94a3b8]">Project: Careexpand (US Healthcare)</span>
+</div>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Led an 8-engineer team driving HIPAA-compliant telehealth dashboards, dynamic patient monitoring charts, and real-time vital ingestion pipelines. Architected asynchronous messaging brokers and reduced core dashboard load times by 48%.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">React</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">Python</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">TypeScript</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">PostgreSQL</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">GCP</span>
+</div>
+</div>
+</div>
+<!-- 3. Innova Solutions -->
+<div class="relative pl-12">
+<div class="absolute left-2 top-6 w-3.5 h-3.5 rounded-full bg-[#334155] ring-4 ring-[#080e1d]"></div>
+<div class="p-6 sm:p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] flex flex-col gap-3">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<h3 class="font-display font-semibold text-xl text-[#f8fafc]">INNOVA SOLUTIONS Pvt. Ltd</h3>
+<span class="font-mono text-xs text-[#94a3b8]">May 2021 — Oct 2022</span>
+</div>
+<div class="flex flex-wrap items-center gap-2 text-xs">
+<span class="font-mono uppercase text-[#818cf8]">Senior Software Engineer</span>
+<span class="text-[#94a3b8]">•</span>
+<span class="text-[#94a3b8]">Healthcare Platforms</span>
+</div>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Implemented scalable frontend UI layers and secure microservices integrations for clinical workflow tools. Engineered patient onboarding pipelines and automated test validation suites.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">React</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">Python</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">MySQL</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">GCP</span>
+</div>
+</div>
+</div>
+<!-- 4. Gaian Solutions -->
+<div class="relative pl-12">
+<div class="absolute left-2 top-6 w-3.5 h-3.5 rounded-full bg-[#334155] ring-4 ring-[#080e1d]"></div>
+<div class="p-6 sm:p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] flex flex-col gap-3">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<h3 class="font-display font-semibold text-xl text-[#f8fafc]">GAIAN SOLUTIONS Pvt. Ltd</h3>
+<span class="font-mono text-xs text-[#94a3b8]">Aug 2019 — Apr 2021</span>
+</div>
+<div class="flex flex-wrap items-center gap-2 text-xs">
+<span class="font-mono uppercase text-[#06b6d4]">Frontend Developer / Team Lead</span>
+<span class="text-[#94a3b8]">•</span>
+<span class="text-[#94a3b8]">Designer Canvas UI &amp; ATSC 3.0 NextGen TV</span>
+</div>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Spearheaded a 9-engineer UI team engineering the proprietary "Designer Canvas UI Tool" and the STF Analytics live visualizer. Architected interactive TV application frameworks utilizing AWS and D3.js data visualizations.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">AWS</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">D3.js</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">React</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">Node.js</span>
+</div>
+</div>
+</div>
+<!-- 5. Inmar Technologies -->
+<div class="relative pl-12">
+<div class="absolute left-2 top-6 w-3.5 h-3.5 rounded-full bg-[#334155] ring-4 ring-[#080e1d]"></div>
+<div class="p-6 sm:p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] flex flex-col gap-3">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<h3 class="font-display font-semibold text-xl text-[#f8fafc]">INMAR TECHNOLOGIES</h3>
+<span class="font-mono text-xs text-[#94a3b8]">May 2018 — Aug 2019</span>
+</div>
+<div class="flex flex-wrap items-center gap-2 text-xs">
+<span class="font-mono uppercase text-[#818cf8]">Jr. Software Engineer to Tech Lead</span>
+<span class="text-[#94a3b8]">•</span>
+<span class="text-[#94a3b8]">Promoted in 4 months</span>
+</div>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Architected "INmail" (enterprise email marketing scaled to SendGrid benchmarks). Migrated legacy ColdFusion engines to Vue.js and Python with PySpark. Engineered "Elask", an in-house Python ORM for Elasticsearch.
+              </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">Vue.js</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">Python</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">PySpark</span>
+<span class="px-2.5 py-1 rounded bg-[#151b2b] font-mono text-[11px] text-[#94a3b8]">Elasticsearch</span>
+</div>
+</div>
+</div>
+<!-- 6. Subalkan & SHPL -->
+<div class="relative pl-12">
+<div class="absolute left-2 top-6 w-3.5 h-3.5 rounded-full bg-[#334155] ring-4 ring-[#080e1d]"></div>
+<div class="p-6 sm:p-7 rounded-2xl bg-[#0d1322] border border-[#1E293B] flex flex-col gap-3">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<h3 class="font-display font-semibold text-xl text-[#f8fafc]">Subalkan Technologies &amp; SHPL</h3>
+<span class="font-mono text-xs text-[#94a3b8]">2016 — 2018</span>
+</div>
+<div class="flex flex-wrap items-center gap-2 text-xs">
+<span class="font-mono uppercase text-[#06b6d4]">Foundational Software Engineering</span>
+</div>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Built Uni Healthcare (real-time ICU bed booking portal), Inspire Young India CRM &amp; e-commerce portal, custom HRMS &amp; payroll calculation engine, and the SHPLUI responsive lightweight CSS framework.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. ARSENAL (TECH STACK) & OPEN ECOSYSTEM -->
+<section class="py-24 lg:py-32 bg-[#0d1322]/60 border-b border-[#1E293B]/60" id="tech-stack">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-14">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="font-mono text-xs tracking-[0.14em] uppercase text-[#06b6d4]">// 05. ARSENAL</span>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-[#f8fafc] tracking-tight">Comprehensive Technical Matrix</h2>
+<p class="text-[#94a3b8] text-base">
+            Production-tested proficiencies spanning AI engineering, frontend frameworks, microservices, cloud infra, and datastores.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="p-6 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-4">
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">AI &amp; Data Engineering</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#818cf8]">Generative AI</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#06b6d4]">LangChain</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">Google ADK</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#06b6d4]">RAG</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">Prompt Engineering</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#818cf8]">Vector Search</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Pandas</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">PySpark</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Hadoop</span>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-4">
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">Frontend Engineering</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#06b6d4]">React</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">Vue.js</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">Next.js / Nuxt</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#818cf8]">TypeScript</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">React Native</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Angular</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#06b6d4]">D3.js</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">Tailwind CSS</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Flutter / Ionic</span>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-4">
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">Backend &amp; Distributed</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#06b6d4]">Node.js</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#818cf8]">Python (FastAPI / Django)</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">Java / Spring Boot</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">NestJS</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Express.js</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#06b6d4]">Redis</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Celery</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Go / C++</span>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-4">
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">Cloud &amp; DevOps</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#06b6d4]">GCP (GKE, Cloud Run)</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#818cf8]">AWS (EC2, S3, RDS, Lambda)</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">Docker</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">Kubernetes</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Terraform</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">Jenkins &amp; GitHub Actions</span>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-4 md:col-span-2">
+<h3 class="font-display font-semibold text-lg text-[#f8fafc]">Databases, Search &amp; Vector Stores</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#818cf8]">PostgreSQL (with pgvector)</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#06b6d4]">Elasticsearch</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">MongoDB</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#f8fafc]">MySQL</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#94a3b8]">SQLite3</span>
+<span class="px-2.5 py-1 rounded bg-[#080e1d] font-mono text-xs text-[#06b6d4]">DynamoDB</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- OPEN SOURCE -->
+<section class="py-24 lg:py-32 border-b border-[#1E293B]/60" id="open-source">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-14">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="font-mono text-xs tracking-[0.14em] uppercase text-[#06b6d4]">// 06. OPEN ECOSYSTEM</span>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-[#f8fafc] tracking-tight">Open Source Tooling</h2>
+<p class="text-[#94a3b8] text-base">
+            Published packages and CSS architecture frameworks designed to accelerate web development and data handling.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="p-6 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#06b6d4]/50 transition-all flex flex-col justify-between gap-5">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between text-[#94a3b8]">
+<svg class="w-5 h-5 text-[#06b6d4]" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<a class="hover:text-[#f8fafc] transition-colors" href="https://github.com/venkatasaikatepalli/create-pagin" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+<h3 class="font-mono font-semibold text-lg text-[#f8fafc]">create-pagin</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Ultra-lightweight zero-dependency JS library for client/server JSON pagination, multi-field filtering, and dynamic key sorting.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-[#1E293B] font-mono text-xs">
+<span class="flex items-center gap-1.5 text-[#06b6d4]"><span class="w-2 h-2 rounded-full bg-[#06b6d4]"></span>JavaScript / NPM</span>
+<span class="text-[#94a3b8] text-[10px]">NPM PACKAGE</span>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#6366f1]/50 transition-all flex flex-col justify-between gap-5">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between text-[#94a3b8]">
+<svg class="w-5 h-5 text-[#818cf8]" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<a class="hover:text-[#f8fafc] transition-colors" href="https://github.com/ignitorcss/ignitorcss.github.io" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+<h3 class="font-mono font-semibold text-lg text-[#f8fafc]">ignitorcss</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Stylus-based modular responsive grid and utility CSS framework engineered for scalable design systems and minimal layout shifts.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-[#1E293B] font-mono text-xs">
+<span class="flex items-center gap-1.5 text-[#818cf8]"><span class="w-2 h-2 rounded-full bg-[#818cf8]"></span>Stylus / CSS</span>
+<span class="text-[#94a3b8] text-[10px]">FRAMEWORK</span>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#06b6d4]/50 transition-all flex flex-col justify-between gap-5">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between text-[#94a3b8]">
+<svg class="w-5 h-5 text-[#22d3ee]" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<a class="hover:text-[#f8fafc] transition-colors" href="https://github.com/ignitorcss/ignitorfonts" rel="noopener noreferrer" target="_blank">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</a>
+</div>
+<h3 class="font-mono font-semibold text-lg text-[#f8fafc]">ignitorfonts</h3>
+<p class="text-sm text-[#94a3b8] leading-relaxed">
+                Curated, performance-optimized web font icon collection designed with minimal DOM footprint and high rendering crispness across Retina displays.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-[#1E293B] font-mono text-xs">
+<span class="flex items-center gap-1.5 text-[#22d3ee]"><span class="w-2 h-2 rounded-full bg-[#22d3ee]"></span>WebFonts / SVG</span>
+<span class="text-[#94a3b8] text-[10px]">ICON SUITE</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. HONORS & CONTACT -->
+<section class="py-20 bg-[#0d1322]/60 border-b border-[#1E293B]/60" id="recognition">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-10">
+<div class="flex flex-col gap-2">
+<span class="font-mono text-xs tracking-[0.14em] uppercase text-[#06b6d4]">// 07. HONORS &amp; DISTINCTIONS</span>
+<h2 class="font-display font-bold text-3xl text-[#f8fafc] tracking-tight">Key Architectural Milestones</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+<div class="p-5 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-2">
+<span class="font-display font-semibold text-base text-[#06b6d4]">Orotron MD Award</span>
+<span class="text-xs text-[#94a3b8] leading-relaxed">Technical Excellence recognition for system architecture and developer mentorship.</span>
+</div>
+<div class="p-5 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-2">
+<span class="font-display font-semibold text-base text-[#818cf8]">4-Month Elevation</span>
+<span class="text-xs text-[#94a3b8] leading-relaxed">Promoted from Jr. Engineer to Tech Lead at Inmar for scaling the INmail engine.</span>
+</div>
+<div class="p-5 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-2">
+<span class="font-display font-semibold text-base text-[#22d3ee]">5+ Scaled Platforms</span>
+<span class="text-xs text-[#94a3b8] leading-relaxed">Architected and deployed enterprise commercial e-commerce systems into production.</span>
+</div>
+<div class="p-5 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-2">
+<span class="font-display font-semibold text-base text-[#06b6d4]">10+ Published Tools</span>
+<span class="text-xs text-[#94a3b8] leading-relaxed">Authored public NPM packages and open-source frontend toolchains.</span>
+</div>
+<div class="p-5 rounded-2xl bg-[#151b2b] border border-[#1E293B] flex flex-col gap-2">
+<span class="font-display font-semibold text-base text-[#818cf8]">BITS Pilani M.Tech</span>
+<span class="text-xs text-[#94a3b8] leading-relaxed">Software Engineering master's degree through prestigious WILP curriculum.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT SECTION -->
+<section class="py-24 lg:py-32 relative overflow-hidden" id="contact">
+<div class="absolute bottom-0 right-1/4 w-[32rem] h-[32rem] rounded-full bg-[#6366f1]/15 blur-[140px] pointer-events-none"></div>
+<div class="relative max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-12">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="font-mono text-xs tracking-[0.14em] uppercase text-[#06b6d4]">// 08. INITIATE CONTACT</span>
+<h2 class="font-display font-bold text-3xl sm:text-4xl text-[#f8fafc] tracking-tight">
+            Have an idea or a role in mind? Let's build it.
+          </h2>
+<p class="text-[#94a3b8] text-base">
+            Available for Principal Architecture leadership, fractional AI engineering, technical consulting, and frontier zero-to-one builds.
+          </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Direct Channels -->
+<div class="lg:col-span-5 flex flex-col gap-4">
+<a class="p-5 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#6366f1]/60 transition-all flex items-center gap-4" href="mailto:venkatasaisoft@gmail.com">
+<div class="w-11 h-11 rounded-xl bg-[#6366f1]/15 border border-[#6366f1]/30 flex items-center justify-center text-[#818cf8]">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-mono text-[10px] uppercase tracking-wider text-[#94a3b8]">Email Transmission</span>
+<span class="font-mono text-sm text-[#f8fafc] truncate">venkatasaisoft@gmail.com</span>
+</div>
+</a>
+<a class="p-5 rounded-2xl bg-[#0d1322] border border-[#1E293B] hover:border-[#06b6d4]/60 transition-all flex items-center gap-4" href="tel:+918142241415">
+<div class="w-11 h-11 rounded-xl bg-[#06b6d4]/15 border border-[#06b6d4]/30 flex items-center justify-center text-[#06b6d4]">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-mono text-[10px] uppercase tracking-wider text-[#94a3b8]">Direct Wire</span>
+<span class="font-mono text-sm text-[#f8fafc] truncate">+91 8142241415</span>
+</div>
+</a>
+<div class="p-5 rounded-2xl bg-[#0d1322] border border-[#1E293B] flex items-center gap-4">
+<div class="w-11 h-11 rounded-xl bg-[#151b2b] border border-[#1E293B] flex items-center justify-center text-[#22d3ee]">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"></path><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</div>
+<div class="flex flex-col">
+<span class="font-mono text-[10px] uppercase tracking-wider text-[#94a3b8]">Physical Base</span>
+<span class="font-mono text-sm text-[#f8fafc]">Serilingampally, Hyderabad, India</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 pt-1">
+<a class="p-3.5 rounded-xl bg-[#151b2b] border border-[#1E293B] hover:border-[#6366f1]/60 flex items-center justify-center gap-2 font-mono text-sm text-[#f8fafc] transition-colors" href="https://github.com/venkatasaikatepalli" rel="noopener noreferrer" target="_blank">
+<span>GitHub</span>
+</a>
+<a class="p-3.5 rounded-xl bg-[#151b2b] border border-[#1E293B] hover:border-[#06b6d4]/60 flex items-center justify-center gap-2 font-mono text-sm text-[#f8fafc] transition-colors" href="https://linkedin.com/in/venkatasaikatepalli" rel="noopener noreferrer" target="_blank">
+<span>LinkedIn</span>
+</a>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="lg:col-span-7 p-7 sm:p-8 rounded-2xl bg-[#0d1322] border border-[#1E293B]">
+<form class="flex flex-col gap-5" id="contact-form" onsubmit="event.preventDefault(); document.getElementById('submission-acknowledgement').classList.remove('hidden');">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="flex flex-col gap-1.5">
+<label class="font-mono text-[11px] uppercase tracking-wider text-[#94a3b8]" for="contact-name">Your Name</label>
+<input class="w-full px-4 py-3 rounded-xl bg-[#151b2b] border border-[#1E293B] text-[#f8fafc] text-sm placeholder:text-[#64748b] focus:border-[#06b6d4] focus:ring-1 focus:ring-[#06b6d4] outline-none" id="contact-name" placeholder="e.g. Alex Mercer" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-mono text-[11px] uppercase tracking-wider text-[#94a3b8]" for="contact-email">Email Address</label>
+<input class="w-full px-4 py-3 rounded-xl bg-[#151b2b] border border-[#1E293B] text-[#f8fafc] text-sm placeholder:text-[#64748b] focus:border-[#06b6d4] focus:ring-1 focus:ring-[#06b6d4] outline-none" id="contact-email" placeholder="alex@organization.com" required="" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-mono text-[11px] uppercase tracking-wider text-[#94a3b8]" for="contact-role">Engagement Scope</label>
+<select class="w-full px-4 py-3 rounded-xl bg-[#151b2b] border border-[#1E293B] text-[#f8fafc] text-sm focus:border-[#06b6d4] focus:ring-1 focus:ring-[#06b6d4] outline-none" id="contact-role">
+<option value="lead-role">Full-Time Architecture Leadership / Staff Engineer</option>
+<option value="ai-consulting">Agentic AI &amp; LLM Architecture Consulting</option>
+<option value="fractional-cto">Fractional CTO / Technical Product Advisory</option>
+<option value="contract-build">Zero-to-One High-Throughput System Build</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-mono text-[11px] uppercase tracking-wider text-[#94a3b8]" for="contact-message">Brief &amp; Context</label>
+<textarea class="w-full px-4 py-3 rounded-xl bg-[#151b2b] border border-[#1E293B] text-[#f8fafc] text-sm placeholder:text-[#64748b] focus:border-[#06b6d4] focus:ring-1 focus:ring-[#06b6d4] outline-none" id="contact-message" placeholder="Tell me about the system challenges, timeline, or leadership scope..." required="" rows="4"></textarea>
+</div>
+<button class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-[#6366f1] to-[#06b6d4] text-[#f8fafc] font-display font-semibold text-base hover:opacity-95 transition-all flex items-center justify-center gap-2 shadow-[0_0_24px_-4px_rgba(99,102,241,0.5)]" type="submit">
+<span>Send Message</span>
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+</form>
+<div class="hidden mt-4 p-4 rounded-xl bg-[#151b2b] border border-[#06b6d4]/40 flex items-center gap-3" id="submission-acknowledgement">
+<span class="w-2.5 h-2.5 rounded-full bg-[#06b6d4]"></span>
+<div>
+<div class="font-display font-semibold text-sm text-[#f8fafc]">Message Transmitted</div>
+<div class="text-xs text-[#94a3b8]">Thank you! Venkata will respond within 24 operational hours.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 9. MINIMALIST DARK FOOTER -->
+<footer class="bg-[#080e1d] border-t border-[#1E293B] py-14">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col gap-10">
+<div class="flex flex-col lg:flex-row lg:items-start justify-between gap-10">
+<div class="flex flex-col gap-3 max-w-md">
+<div class="flex items-center gap-3">
+<img alt="VK Tech &amp; AI Monogram" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDmSapjkBmqSiN0050BmjJynCiv67LTxG8bkNrhgufS0RchDQhq2I9CtZ05Ln8tBuwBYVGiAU1WjArscFm-Y5jmtWePFjLFj0SjY77gc-ibhKVO98LfHBRJBrQLKrgWWcHIIH3IF1lS1u6r82OKGtyHDMzIGWpyyhvG3bhhs3M3ujZOI7MEmNlNGl77P8WYbnHiBVSQ6FnQQ18ScogSgEuTRUXW5ncZ9h0t169booL3"/>
+<span class="font-display font-semibold text-lg text-[#f8fafc]">Venkata Sai Katepalli</span>
+</div>
+<p class="text-sm text-[#94a3b8]">
+            Engineering enterprise neural systems, multi-agent frameworks, and high-throughput cloud infrastructure with mathematical rigor.
+          </p>
+<span class="font-mono text-xs text-[#94a3b8]">Serilingampally, Hyderabad, India</span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-8 text-sm">
+<div class="flex flex-col gap-2">
+<span class="font-mono text-[11px] uppercase text-[#06b6d4]">Navigation</span>
+<a class="text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#about">About</a>
+<a class="text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#ai-agents">AI &amp; Agents</a>
+<a class="text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#ventures">Ventures</a>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-mono text-[11px] uppercase text-[#06b6d4]">Engineering</span>
+<a class="text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#experience">Experience</a>
+<a class="text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#tech-stack">Tech Stack</a>
+<a class="text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#open-source">Open Source</a>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-mono text-[11px] uppercase text-[#06b6d4]">Signals</span>
+<a class="text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="https://github.com/venkatasaikatepalli" rel="noopener noreferrer" target="_blank">GitHub</a>
+<a class="text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="https://linkedin.com/in/venkatasaikatepalli" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="text-[#94a3b8] hover:text-[#f8fafc] transition-colors" href="#contact">Email</a>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-[#1E293B] flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-[#94a3b8]">
+<span>© 2025 Venkata Sai Katepalli. All architectural systems operational.</span>
+<div class="flex items-center gap-2 text-[#06b6d4]">
+<span class="w-2 h-2 rounded-full bg-[#06b6d4] animate-pulse"></span>
+<span>HYD-DC-01 // PRODUCTION</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
